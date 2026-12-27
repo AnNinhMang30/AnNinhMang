@@ -182,9 +182,9 @@ Mốc tham khảo: dưới 0,1 ổn định; 0,1 đến 0,25 cần theo dõi; tr
  
 | Thành viên | Phần việc |
 |---|---|
-| (tên) | Dữ liệu, tiền xử lý, tập drift |
-| (tên) | Huấn luyện, đánh giá, chọn ngưỡng |
-| (tên) | Ứng dụng Streamlit |
+| (Thư) | Dữ liệu, tiền xử lý, tập drift |
+| (Nam) | Huấn luyện, đánh giá, chọn ngưỡng |
+| (Nhân) | Ứng dụng Streamlit |
  
 ## 12. Kết quả
  
