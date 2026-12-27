@@ -39,6 +39,7 @@ Sản phẩm là một app Streamlit. Người dùng tải lên file CSV chứa 
 App cũng cho biết lô dữ liệu này có khác nhiều so với dữ liệu lúc huấn luyện không.
  
 ## 3. Xử lý dữ liệu 
+**Truy cập link để tải dữ liệu (CICIDS2017_improved)**: https://www.kaggle.com/datasets/ernie55ernie/improved-cicids2017-and-csecicids2018?resource=download-directory 
 **Xử lý theo thứ tự:**
  
 1. Đọc 5 file
