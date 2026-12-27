@@ -1,4 +1,3 @@
-data/
 models/*.joblib
 __pycache__/
 .venv/
