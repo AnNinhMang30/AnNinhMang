@@ -122,20 +122,6 @@ PSI đo mức thay đổi phân phối. Chia mỗi đặc trưng thành tối đ
  
 Mốc tham khảo: dưới 0,1 ổn định; 0,1 đến 0,25 cần theo dõi; trên 0,25 thay đổi đáng kể.
  
-```python
-import numpy as np
- 
-def psi(ref, cur, bins=10, eps=1e-6):
-    q = np.linspace(0, 1, bins + 1)[1:-1]
-    edges = np.unique(np.quantile(ref, q))
-    def ratio(x):
-        idx = np.searchsorted(edges, x, side="left")
-        counts = np.bincount(idx, minlength=len(edges) + 1)
-        return np.clip(counts / len(x), eps, None)
-    r, c = ratio(ref), ratio(cur)
-    return float(np.sum((c - r) * np.log(c / r)))
-```
- 
 ### Ba lô thử nghiệm
  
 | Lô | Cách tạo | Câu hỏi |
